@@ -6,3 +6,7 @@ asd
 
 ##kedua
 asdasd
+
+
+##setelah public
+1
